@@ -1,0 +1,170 @@
+{
+    "metrics": {
+        "http_req_blocked": {
+            "max": 59.7248,
+            "p(90)": 1.1937400000000002,
+            "p(95)": 1.5187650000000001,
+            "avg": 0.9133983164983168,
+            "min": 0,
+            "med": 0.5706
+        },
+        "http_req_sending": {
+            "med": 0,
+            "max": 1.5903,
+            "p(90)": 0,
+            "p(95)": 0,
+            "avg": 0.025907744107744105,
+            "min": 0
+        },
+        "http_req_receiving": {
+            "avg": 0.3467728956228955,
+            "min": 0,
+            "med": 0,
+            "max": 58.9082,
+            "p(90)": 0.7710200000000001,
+            "p(95)": 0.9259200000000004
+        },
+        "data_sent": {
+            "count": 54351,
+            "rate": 1793.9539148617152
+        },
+        "iterations": {
+            "count": 297,
+            "rate": 9.803026857167843
+        },
+        "vus_max": {
+            "value": 3,
+            "min": 3,
+            "max": 3
+        },
+        "http_req_duration{endpoint:items}": {
+            "p(95)": 2.5872599999999997,
+            "avg": 1.5993444444444445,
+            "min": 0,
+            "med": 1.2744,
+            "max": 59.7083,
+            "p(90)": 1.9941800000000005,
+            "thresholds": {
+                "p(95)<5000": false
+            }
+        },
+        "http_req_tls_handshaking": {
+            "med": 0,
+            "max": 0,
+            "p(90)": 0,
+            "p(95)": 0,
+            "avg": 0,
+            "min": 0
+        },
+        "http_req_duration{expected_response:true}": {
+            "p(95)": 2.2074550000000004,
+            "avg": 1.3037688552188562,
+            "min": 0,
+            "med": 1.09985,
+            "max": 59.7083,
+            "p(90)": 1.86306
+        },
+        "iteration_duration": {
+            "p(90)": 306.15134,
+            "p(95)": 310.62412,
+            "avg": 306.00172255892255,
+            "min": 302.2486,
+            "med": 304.4707,
+            "max": 368.051
+        },
+        "http_req_failed": {
+            "passes": 0,
+            "fails": 594,
+            "value": 0
+        },
+        "http_req_duration{endpoint:report}": {
+            "avg": 1.0081932659932655,
+            "min": 0,
+            "med": 0.8843,
+            "max": 9.1167,
+            "p(90)": 1.6936000000000009,
+            "p(95)": 2.0279999999999996,
+            "thresholds": {
+                "p(95)<5000": false
+            }
+        },
+        "http_req_waiting": {
+            "min": 0,
+            "med": 0.6414,
+            "max": 8.6034,
+            "p(90)": 1.6262200000000002,
+            "p(95)": 1.8551700000000002,
+            "avg": 0.9310882154882169
+        },
+        "http_req_connecting": {
+            "p(95)": 1.418865,
+            "avg": 0.773987373737374,
+            "min": 0,
+            "med": 0.5528500000000001,
+            "max": 59.7248,
+            "p(90)": 1.14223
+        },
+        "http_reqs": {
+            "count": 594,
+            "rate": 19.606053714335687
+        },
+        "http_req_duration": {
+            "avg": 1.3037688552188562,
+            "min": 0,
+            "med": 1.09985,
+            "max": 59.7083,
+            "p(90)": 1.86306,
+            "p(95)": 2.2074550000000004
+        },
+        "checks": {
+            "passes": 1188,
+            "fails": 0,
+            "value": 1
+        },
+        "vus": {
+            "value": 3,
+            "min": 3,
+            "max": 3
+        },
+        "data_received": {
+            "count": 609444,
+            "rate": 20115.811110908413
+        }
+    },
+    "root_group": {
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {},
+        "checks": {
+            "items: HTTP 200": {
+                "name": "items: HTTP 200",
+                "path": "::items: HTTP 200",
+                "id": "8175e355fd567c4e626f406e8d559e5f",
+                "passes": 297,
+                "fails": 0
+            },
+            "items: JSON contains items array": {
+                "passes": 297,
+                "fails": 0,
+                "name": "items: JSON contains items array",
+                "path": "::items: JSON contains items array",
+                "id": "b9e90b5f0934b0ca033c0fa58d148a82"
+            },
+            "report: HTTP 200": {
+                "name": "report: HTTP 200",
+                "path": "::report: HTTP 200",
+                "id": "49a52c1ec45219f74e81ae594dcf7dff",
+                "passes": 297,
+                "fails": 0
+            },
+            "report: JSON contains summary array": {
+                "name": "report: JSON contains summary array",
+                "path": "::report: JSON contains summary array",
+                "id": "e4734e5ed5489cae5aba338d1c5b80cf",
+                "passes": 297,
+                "fails": 0
+            }
+        },
+        "name": "",
+        "path": ""
+    }
+}
